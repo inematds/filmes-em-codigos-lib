@@ -10,6 +10,13 @@ Quieres cambiar un detalle de la película y conservar lo que ya quedó bien. Es
 
 [Abrir la guía](https://inematds.github.io/filmes-em-codigos-lib/guia/es/) · [Bibliotecas de estilos y películas en código](https://inematds.github.io/filmes-em-codigos-lib/guia/es/#biblioteca) · [Alto realismo en código](https://inematds.github.io/filmes-em-codigos-lib/guia/es/#realismo)
 
+## Cuánto cuesta
+
+La guía es gratuita y ver las películas no gasta IA. Solo necesitas un asistente de IA si quieres ayuda para leer el código o crear tu escena. En ese caso aplica el límite o el cobro de tu plan: consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Tu asistente explica el código del autor y puede escribir el programa de tu escena. Cada pedido y cada corrección gastan el límite de tu plan.
+- **⚙️ Programa, sin IA:** El navegador abre la guía. Para crear, el motor calcula los fotogramas y FFmpeg une imagen y sonido en tu computadora, sin gastar IA.
+
 ## El proceso, de principio a fin
 
 1. Abres la guía, eliges estilo o alto realismo y ves una demostración.

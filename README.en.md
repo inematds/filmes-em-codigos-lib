@@ -10,6 +10,13 @@ You want to change one detail in a film and keep what already works. This librar
 
 [Open the guide](https://inematds.github.io/filmes-em-codigos-lib/guia/en/) · [Libraries of styles and films in code](https://inematds.github.io/filmes-em-codigos-lib/guia/en/#biblioteca) · [High realism in code](https://inematds.github.io/filmes-em-codigos-lib/guia/en/#realismo)
 
+## How much it costs
+
+The guide is free, and watching the films doesn't use any AI. You only need an AI assistant if you want help reading the code or creating your own scene. In that case, your plan's limit or billing applies: check the price on the official site.
+
+- **🧠 AI:** Your assistant explains the creator's code and can write the program for your scene. Each request and each fix uses up your plan's limit.
+- **⚙️ Software, no AI:** The browser opens the guide. To create, the engine renders the frames and FFmpeg combines image and sound on your computer, without using any AI.
+
 ## The process, from start to finish
 
 1. Open the guide, choose a style or high realism, and watch a demo.
